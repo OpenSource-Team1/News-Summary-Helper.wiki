@@ -1,1 +1,2 @@
 Welcome to the News-Summary-Helper wiki!
+![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/OpenSource-Team1/News-Summary-Helper?utm_source=oss&utm_medium=github&utm_campaign=OpenSource-Team1%2FNews-Summary-Helper&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
